@@ -1,0 +1,475 @@
+{
+  "collected_at": "2026-12-14",
+  "lookback_days": 7,
+  "count": 36,
+  "news": [
+    {
+      "companies": [
+        "posco"
+      ],
+      "title": "포스코 회추위 출범 임박···역할 커진 7인에 쏠린 눈",
+      "source": "시사저널e",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T17:23:15+09:00",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PbGZVLUp2bzJQZWdLdGFDRUc1S2E1djJGWFozNmphYWtkZ2RBQnk2VmlHckhrbTBiTlNvQU1pNGY1M21tdWdKZ3ZmUjBJRUhzOTIzN2dJWnJPZXVqS2xtZlhSRXpzQ1RjMzZSLWxyeDZiaTlFR1HSAXZBVV95cUxPT2xmVS1Kdm8yUGVnS3RhQ0VHNUthNXYyRlhaMzZqYWFrZGdkQUJ5NlZpR3JIa20wYk5Tb0FNaTRmNTNtbXVnSmd2ZlIwSUVIczkyMzdnSVpyT2V1aktsbWZYUkV6c0NUYzM2Ui1scng2Ymk5RUdR?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "posco"
+      ],
+      "title": "소방청ㆍ포스코이앤씨, 올 한 해만 화재 취약계층 305가구 주거 개선",
+      "source": "FPN-소방방재신문",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T17:01:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jZkJQU3ZST0UxTWloUzk4TEpxTE5KSmUydHRLSEtoa2xlUHJIclE0N2hnREphVmd3SWhnYklNc0xrMTJfVlE?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "posco"
+      ],
+      "title": "포스코, 전자파 막는 데이터센터용 강판 만든다",
+      "source": "한국경제",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T15:31:47+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0U1dxeGVUbEc5ZGFDbkMxb1h0c1lWb3ZoWUNGbEhCem5Eem9SdkFNNUdTcnhMN3h3d3hqRlRaeDRyMVNZWWFmNDRkRURGc3pHV3RrWFNIRFI2dw?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "posco"
+      ],
+      "title": "포스코 차기 회장 인선 절차 돌입…'장인화 2기' 열리나",
+      "source": "대한데일리",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T11:54:52+09:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXbkk2b0ZWSm51WGJHaVBxcl9qTFVfeHd4RmFxTXV0M3pSWWJqeW12dEdldUN0am5Zem5hMThBVWp6eW56bXE2VlpRdHhISHItZldKNlNHZFFCTUFyMHZvTUJaLXh0Z1huMnNr?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "posco"
+      ],
+      "title": "에너지·식량·희토류 그리고 방산…존재감 커지는 포스코인터 [포스코의 방산 재발견]",
+      "source": "이투데이",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T05:00:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03OUp4d2o0SzRWMXJSdENTTDQ2RkdEZWVEN3ltNnVKMUlnOHZKeVk5bTExMlRCa3VQTnQtTEJ6RFFxMWRFUVpOQmswbE8yaS13anBXMg?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "gscaltex"
+      ],
+      "title": "'QWER 시구+ B1A4 미니콘서트' 장충이 민트빛으로 물든다! GS칼텍스, 22일 크리스마스 특집 개최",
+      "source": "머니투데이",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T20:36:51+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NRWIxZ0VkdkFUdDZpY1RUVW9pMGx6WGpmZTJFYVM1VHRvUndsOWpUSjJzejBvMmZGVzFnZnkxNE8tVEtCMGMwZzl2TzNRN05kSVVLM3p4akNJUnBYVUl2ZGRBaHUzUl90SEHSAW9BVV95cUxNMmJvSnpQTmU3ZEZnNGhxRFlaejRZdkhRZ1hFWFBSeG5DM0dncHdZMTlYTU5nZTZpM0VBOVhTS2lkTG1BX20yODhYWE9KcTRJblNzdWh0QnRNSFRhWERueGZFakpDRFQyUVV1UW1QYUk?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "gscaltex"
+      ],
+      "title": "장충에 B1A4+QWER 뜬다! 1위팀 크리스마스 이벤트는 다르네…GS칼텍스, 22일 '메리 민트 나잇' 개최",
+      "source": "SPOTV NEWS",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T17:25:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IclIwemZaTmVvdEF5QTRrajJ2VnpuU2JIX3h6b2xJLXdGVkhvZURPM01TTm5FYlBRRF9BTWVuTEx1cFZ6NHZxcDRtSVphWmdVekFMU1p1UXhrUVlyN3VmR29LTDJKaENVbS1Tc1RBRG0?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "gscaltex"
+      ],
+      "title": "QWER, 22일 GS칼텍스 홈경기에서 시구…B1A4와 특별 공연",
+      "source": "뉴스1",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T16:26:44+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OZHFXM0Z0MHppWUt2R3hlVGJ6NzR3N3pQZ2UwT3hrTTNOenFiZXoxZDFLYURWbFNjWVBYSHEybDJoVThncktSZlBHbHNIek5STXBWWWhuNmhrdw?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "gscaltex"
+      ],
+      "title": "GS칼텍스, 지역 예술인재 육성…문화예술 사회공헌 확대",
+      "source": "센트럴경제",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T16:14:32+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wXzVGeS1IUEp4d0ptMXo2MGJKcWpXakRkVjFoZVcxcWVEeWNJb2puajdWZjVGNjZzLUFJbTNmc2Iwc3lZRzF2UDlnZzY5anVOSnZFX21zdklfcTlUeTJ1cnNpbWFMMm_SAWpBVV95cUxQQ3E4bEx4TTdVSnJ3ek4zblV1b1lRLWVuMjdkN2c0ZlJTVUN1SXNKN0YwV2pHSTVPTmJXZFdfaHR6eFlfZHB2S3pxY0NtbmNfUWZ4WTFFNkZDRjY1M1FfV1VKMG4wdzBRM2FR?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "gscaltex"
+      ],
+      "title": "청소년 예술 인재 육성하는 GS칼텍스...20일까지 '드림캔버스' 결과전 개최",
+      "source": "파이낸셜뉴스",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T12:31:15+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91MlhReWRpdFJXOVdMc1NQTXpPZU90SGxURVRJb2Jjbm9zRElFOEg4Z3lpV3pES29PdUpGT3NxTzd1dkZ1Vzh5WXJPNUN3Vno0bU0xZHRla2ROUQ?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "samsung_sdi"
+      ],
+      "title": "거세지는 배터리 가격 공세…삼성SDI, 기술로 ‘정면돌파’",
+      "source": "ER 이코노믹리뷰",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T16:16:21+09:00",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xOFRFSnJPVG1PMGVOLWRnNnJUWGJwcUZ6Qk5fYzJQU1NSVGxuVmY3alp2akxGUUJ6TWpKQVpZNGlSZVFvYktiOElpS2JpVHVrLThxT3IzUERpOENaTFptbGlwSFcyRWptM25SVA?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "samsung_sdi"
+      ],
+      "title": "에코프로비엠 10만원 눈앞·삼성SDI 8%대 점프…차세대 전지 온기 확산",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T14:47:04+09:00",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOQ1laU2dHa2JiVWdLbFR4VkJuMFpWTGczVjhjd3E0RWQ4UTZZQmpjOFV0ZUhVd01pcE55d1I1dDdCeEMtS2g5N2V4YmRtSU1ReHIwWkxkS3lEUVVRM0hmYkhLSERlNjRfZzRBMU5aT0N5YWhDSTBR0gF3QVVfeXFMUE5DWVpTZ0drYmJVZ0tsVHhWQm4wWlZMZzNWOGN3cTRFZDhRNllCamM4VXRlSFV3TWlwTnl3UjV0N0J4Qy1LaDk3ZXhiZG1JTVF4cjBaTGRLeURRVVEzSGZiSEtIRGU2NF9nNEExTlpPQ3lhaENJMFE?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "samsung_sdi"
+      ],
+      "title": "2차전지(나트륨이온) 관련주 일제히 강세…삼성SDI 8%↑ 에코프로비엠 10만원선 눈앞",
+      "source": "CBC뉴스",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T10:23:38+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kbmp1WHE5Ylk3Y3JOMFJuUWNHUDlIQ0NBUkRxVG1FeEprZnJEMzRDWHlNVGRkdkwtZHU5bC1FUlN4SS1TU3g3b0hjWXNrWFBuMTFBRUtKY3BVaW5hdmVDNDFNZEVlNmsw?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "samsung_sdi"
+      ],
+      "title": "[특징주] 삼성전자, 리벨리온 투자 검토에 상승…삼성SDI 6%대 강세",
+      "source": "센머니",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T10:02:21+09:00",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3Rlk4THVUNUpOMVNiMVpqeUQ2eVZJdGRjWjFYT1A0cU90RFJ5LXZidFNzYWd0b09qWGdLZEVwMDY4YXhRQ1d2dU9Ia1p4czB1MmVKV1Q4SW1fWE5reUJxbzYyYm9McTA4VnNSdg?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "samsung_sdi"
+      ],
+      "title": "ESS 시장 확대 기대…삼성SDI·LG에너지솔루션 등 전기제품株 '요동'",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T09:27:05+09:00",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVZUpxZlI2Vm96OXhBc1NRajNsckJJSFBLS0x6SjRwb1hBNXNUcW1uUm12Y2FqSVBsemFLTDJvRy1oY3pKMUJPTDhFdTZCRDFkUHRpY3dhZHpPRXRCM3UtdDBCQmpvNUhWNGJFOVpEQ2FnU3o4a1BZ0gF3QVVfeXFMUFVlSnFmUjZWb3o5eEFzU1FqM2xyQklIUEtLTHpKNHBvWEE1c1RxbW5SbXZjYWpJUGx6YUtMMm9HLWhjekoxQk9MOEV1NkJEMWRQdGljd2Fkek9FdEIzdS10MEJCam81SFY0YkU5WkRDYWdTejhrUFk?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "samsung_elec"
+      ],
+      "title": "삼성전자, 리벨리온 투자 검토에 차세대 'R200' 칩 파운드리 향방 주목",
+      "source": "지디넷코리아",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T17:52:12+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TTXlwWFd0ZU9EX3dtQjhkRWVDeHVWdGdZeVBfamdoN2w5a3JJdmppSTdMQktyWjlDRHhhMmFGTzZhMVd1UGRTR3doZTVEWWdxTjJRcGFB?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "samsung_elec"
+      ],
+      "title": "[단독] 삼성전자, HBM4E 내년 3월 양산…공급도 늘린다",
+      "source": "서울경제",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T17:20:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11WEV2S0tiVllEUlZlbVNjX2V5VFIzVjZ2LXlKMkwxYVVod3VqUTBvdEg5bDBTc3RaQmhiYWw3cUF4NzlWZHpIdExoZ2c5a0MwcGfSAVNBVV95cUxPTTAxY1ZhNjhrbWk1c0QtbGVhcnVDc0gwOWxfM0EwTnJtMExDU1VjZnU2UjFrOFc2T3NvRkNvbzdqVnNZVk8wWVJwZEpmVTljaGtUQQ?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "samsung_elec"
+      ],
+      "title": "AI 안경 확산…삼성전자 비롯 테크 기업들, 보안 통제 나섰다",
+      "source": "아이티데일리",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T16:55:26+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XSGMxaG5kWE55M3NsZGhoNW1JMmxWdWZjZDdrd3FTcGdVQ2N6eHhCa0d5OGg5SDdFcWlSN25WNFhHSXRCTzhUNU9QVEJhd2g1TUc5Z3ZfbC1YeDQ3RW44UXRMX3pFQjJt?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "samsung_elec"
+      ],
+      "title": "삼성전자, 리벨리온에 2억 달러 투자 검토…국산 AI 반도체 육성 속도",
+      "source": "엠에스투데이",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T16:27:45+09:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PV3hIQURTYU45MC1lemttNi1VR2VZRHRRZTY0MWxoVGZiR1RwZEJibTVpNlpTNllsYjZqZi1qajFkanZfY2w4ODdWSjBTbXh3T1NtZTNRQmdKSXZyRmZuek92eldnMkcweUxRTG8ycl_SAXBBVV95cUxNT1d4SEFEU2FOOTAtZXprbTYtVUdlWUR0UWU2NDFsaFRmYkdUcGRCYm01aTZaUzZZbGI2amYtamoxZGp2X2NsODg3VkowU214d09TbWUzUUJnSkl2ckZmbnpPdnpXZzJHMHlMUUxvMnJf?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "samsung_elec"
+      ],
+      "title": "[재계 인사이드] 삼성전자, 반도체 집중·정예화→사업 다각화",
+      "source": "뉴스투데이",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T16:02:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rVmRIenRKMm1abzA5MmZBTXdUcVZMU1ZRM3pkUW5CcTdZQncxN3BDaml0RXRialVZSF9wT1lWS0hNWWw1VG1wZ2JEYXNsQkVOVlZfOFlBYlUtYUtGUUE?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "linde_korea"
+      ],
+      "title": "린데코리아, 제조운영부문 배관 엔지니어 정규직 채용",
+      "source": "잡포스트",
+      "published": "2026-12-11",
+      "published_at": "2026-12-11T11:56:07+09:00",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QSzhWMkJia3NlaGRCaXlOdW5iSWpZSksxNTl1X3dFVVNDeTZsTkZzLXdnUDFGajNLT1dNZ1ZLLUJmNlc3akplaDdmN200cUo1RzlEN25icTJxLWJiN01CLXBuUEdnaTduSUx0bWhDa2llZ9IBckFVX3lxTE5QSzhWMkJia3NlaGRCaXlOdW5iSWpZSksxNTl1X3dFVVNDeTZsTkZzLXdnUDFGajNLT1dNZ1ZLLUJmNlc3akplaDdmN200cUo1RzlEN25icTJxLWJiN01CLXBuUEdnaTduSUx0bWhDa2llZw?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "oci"
+      ],
+      "title": "OCI홀딩스, '본격 성장의 시기가 다가오는 중' 증권사 발표에 강세",
+      "source": "매일경제 마켓",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T10:33:05+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PMXVPMV8yNnFSdmZhTmYycWF2bEcwRjRxeDlwelhWakZCN09hSkV5aHNhUVRNSVFYOE50X3ppWF8tVzl2M3cwUHN1VlFqUjZzbEE?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "oci"
+      ],
+      "title": "OCI홀딩스·한화솔루션 오르고 한국전력 7%대 상승..태양광·풍력·전력주 동반 강세",
+      "source": "CBC뉴스",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T10:13:57+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53MjA1TF94UG8xWUN3c0dPdnFJcGNQalFEYlE1UUU0ZGFVM3BJdzRwU2dkTUROTGNQczIxTmtQYWFsdUQyRDhtR0VBMEFJRmViNkdkMmpybGo2Yi1yTzhsQ18yMmtrWnhC?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "oci"
+      ],
+      "title": "한화투자증권 \"OCI홀딩스 4분기 영업익 200% 급증…목표가 27만원\"",
+      "source": "데이터투자",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T08:57:38+09:00",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PTHFHTlZzUDJZOXVZZ29sb1pxZTlFcDRkOXBHckUyeTJ6TnFRdkNEMWFJcXZqalY3TS1hQW1uOUhUeHZmWHZYRU9jd0lTU0N6WWFveGZ6SVYzczlCbTAzYkM3aXVHQU5ZTkNlMFNzbDZsdkk?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "oci"
+      ],
+      "title": "한화證 “OCI홀딩스, 비중국 태양광 소재 성장 본격화… 목표가 27만원”",
+      "source": "Chosunbiz",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T08:36:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcTlydFRHMkpSaUhaQVZDN3VrNmZySVdLYUFId1hKVlg4SElyZUdtWjk0OWNHeXVlVDdjZXVrN2FJQTNzZ0VKZ2hpUy1qVDRjclFTLWZFNkM4ZVlnWlVIX1RJaVg5Nm9ka05PTFp1a1BJNUloZnJUSmJtXzhOMnhWSk5HUXVnQzhl0gGcAUFVX3lxTFBWRndlTHJvT05KSElLTExkNTRSMmVxUkZZZ0xxcDROYk54aDhlUDJxSy0taWJBc3RscWprcXlsSGlyanF3cklXOXA1UUxqRWRIWUR1RjRZTUc0cHhGcTF1NDk4X1M1X0ZWYWFieklFX2pzQ2RPOUVYb0xDeVJ2aXB2UUk3eUxOMzJRdEE4blYtZG42aTBDdzFfbHczbQ?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "oci"
+      ],
+      "title": "한화證 “OCI홀딩스, 美 탈중국 태양광 공급망 재편 최대 수혜”",
+      "source": "팝콘뉴스",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T08:31:39+09:00",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFWFdISE5jVTZWa1VWazJ5cWNOdkE4YzAxdThxaVlwdTJMcGM1T2FObGd6MmtreVNVN2FocmpIbHJHUkU0TmRGbF9yR1djclRkaHRlcFhBWmpfTjZxZDBwVVVmaTd1eTFwaW5CQVk3d9IBckFVX3lxTFBzM0tJWl85SzJCYjRxR2VyYjVsTVdpSmUzb3JBSVVMN1piVHRXREdMX0hPZ0lXNldtbjJvU1NzLUk3OHlDNkVaZEpLdEJGeDh2a0FxcXQxLUdwOFI1Ym92aXdfV0xLbTdoT0RUOWQzRFNqZw?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "hyundai_motor"
+      ],
+      "title": "현대차·기아, 정부와 '전기차 생태계 강화' 맞손⋯2030년까지 8.5조 상생 투자",
+      "source": "아이뉴스24",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T17:47:20+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tWUo1dnRaUXMtRXlMc2IxcDZNWklqMkRwcVFhVnEzN2tmSVlTZXphWmZKUHh3MHNHUWd2NGNxOExrSEpPR2lwQVdiOA?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "hyundai_motor"
+      ],
+      "title": "현대차·기아, 전기차 생태계 상생 지원 늘린다",
+      "source": "한국경제",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T17:38:19+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlUFM2RnJVQVp1Z0JmeVo1UUVwZVBhbUI3RlNVMjZOLW9UT3owLXgtUHJjTUhkTUlRUDl4bE9BdHJaRTdCcW9EY0lRR1VrSUo0ZUdFNzdQWWt0UQ?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "hyundai_motor"
+      ],
+      "title": "산업부·현대차, 생산세액공제 기반 전기차 산업 경쟁력 강화",
+      "source": "헬로티",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T17:31:05+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83Wlcya2xQZk1nRHFidmM1N3lrTlN3Sm9hUEdKLWVET1lvUEVPR2VlNUJ4QUtoc3Y1VWsxZ0FCQ3M4SWt4b2tRMmRzVkZrYmk1SmZiTWlvaVpNS3FyVC1n?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "hyundai_motor"
+      ],
+      "title": "현대차·기아, 전기차 국내생산세액공제 활용해 산업 경쟁력 강화 나선다",
+      "source": "news.bbsi.co.kr",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T17:29:36+09:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EVDhnV1lhZ3YtOGN3NTd3a0lCelJwZFo4aGxHNmhlZHJvZVpRSnRCTWNHdHlrLXNudUNlUlBvdXo2dDhaTUgzZWhVVWUwLW1WMTllSnJ2dUJZeE5ZR3JyS29CNGd3cFBWQzZz?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "hyundai_motor"
+      ],
+      "title": "현대차, 기아에 밀리고 테슬라에 치이고…내수 경쟁력 시험대",
+      "source": "지디넷코리아",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T17:21:23+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vZlZNQWtEV1BIYWF1Q0JUenlicFBlR3lBeFh3RURVR0w4Ty1WVkZlR2tkWTB6cXJoekV6dnlPVTU2M21vZjZSTVJkOW1uZl9nVDVCSDJn?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "sk_group"
+      ],
+      "title": "세미에이아이, 노종원 전 SK하이닉스 사장 영입",
+      "source": "파이낸셜뉴스",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T19:09:03+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CcGpyM3RmM3hMV3pWVW1jNEZPdFJ4WFk0ZldvQXBpal8tQXVGMGtwMjBXTGZmZ2pQTWRTMy1jSDNrZmltdjA1YktMemliaWhNMFJuSU9sOVdmQQ?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "sk_group"
+      ],
+      "title": "SK스토아 인수 나선 퀸잇 \"홈쇼핑 방송 전후 시장 잡겠다\"",
+      "source": "한국경제",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T17:00:05+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zVlhJbmNDdjNKWTdJNG04VWJzVXNScGcwX3pHWlhuMlgxQ3pSSEFkdDFrVHZPS1phaHVpWUtlMXhyWDU0S3VLYV9OMUlhTGxUN29uUkZtYkdadw?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "sk_group"
+      ],
+      "title": "[SK 석화 리밸런싱]③ 인천석화 13년…변화한 투자 핵심은 'SI'",
+      "source": "Daum",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T16:57:51+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBrRVhmdVRHSnRmalFSXzhMcl9ick1HM3hGMlhRakEwNlpzUTFvMklDRHZSd1NPaFJWS0xacU0tTVd2a3NDRGc?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "sk_group"
+      ],
+      "title": "SK텔레콤, 포켓몬 키즈폰 ‘파이리 에디션’ 선봬",
+      "source": "매일일보",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T16:35:52+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kVmxvUFhwd05UUjdSQXhaa0hPVHFmTkZDTkhDM0tmZDg5TVNJQjBZaDRKZkJZLWE3TlEwUWdOZHIzNU9DMng2bWl0Tlg5WWFRZHA5R1BGNVFlSnM0a1Q1RXhNZzQ?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    },
+    {
+      "companies": [
+        "sk_group"
+      ],
+      "title": "20조 자사주 매입 끝나는 SK하이닉스…절반은 다시 시장에?",
+      "source": "머니투데이",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T16:32:45+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fOHVPVlBOc2JULWZJVFQtSGZYcFhMbmxCX2VTa2ktMmZEbzNBdURWLXlkblFvVzRxVWZoQkZzenYtaGphNkhHQThQSDJ1ZUNzWDJzejlMZTVuQXdEZnZGMGNhcW9BWVQ40gFuQVVfeXFMTkRVVDhkQkV2YmVIbnBOLW9qZHZRN0V2ZXFJWWRTRE5hak5xMDFaS2pMX2tNUzUxZ2xpckhqajBSamlOdFNISUtwcGpuVmZYUEk2RnZkWnNqd1F3VWp0NDBFZmtxSU5ITW5Rd194YlE?oc=5",
+      "summary": "",
+      "title_match": true,
+      "window_days": 7
+    }
+  ]
+}
