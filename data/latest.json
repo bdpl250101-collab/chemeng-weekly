@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:01+09:00",
+  "generated_at": "2026-12-25T11:54+09:00",
   "week": "2026-W52",
   "lookback_days": 7,
   "topic_totals": {
@@ -274,7 +274,7 @@
     }
   ],
   "deadline_soon_days": 7,
-  "today": "2026-12-24",
+  "today": "2026-12-25",
   "papers": [
     {
       "topics": [
